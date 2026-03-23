@@ -1,0 +1,55 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 0.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  display: inline-block;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #2563eb);
+  color: white;
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 20px rgba(37, 99, 235, 0.27);
+}
+
+.btn-secondary {
+  background-color: var(--surface);
+  color: var(--primary-dark);
+  border-color: #bfdbfe;
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary-soft);
+  border-color: #93c5fd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
